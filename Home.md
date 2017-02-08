@@ -2,7 +2,9 @@
 
 ## ¿Qué requisitos tiene que cumplir una aplicación para poder probarse?
 
-La aplicación en cuestión debe poder soportar un chat en el que varios usuarios puedan comunicarse entre si. Por lo tanto, requiere lanzar la aplicación como un servidor que escuche de un puerto concreto y ofrecer una conexión WebSocket sobre la dirección '/chat' en el mismo puerto.
+La aplicación en cuestión debe poder soportar un chat en el que varios usuarios puedan comunicarse entre si. 
+
+Requiere lanzar la aplicación como un servidor que escuche de un puerto concreto y ofrecer una conexión WebSocket sobre la dirección '/chat'.
 
 ### Primera conexión
 
@@ -48,6 +50,56 @@ Aunque las pruebas que se realizan no lo requieren, la aplicación puede impedir
 }
 ```
 
-Además, y de cara a probar rápidamente el correcto funcionamiento de la aplicación, puede ofrecerse un cliente mediante http
+Además, y de cara a probar rápidamente el correcto funcionamiento de la aplicación, puede ofrecerse un cliente http que permita realizar la conexión desde el navegador. La plantilla de este cliente puede encontrarse [aquí](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
 
 ## ¿Cómo incluyo una aplicación en una comparativa?
+
+**WebChatTest** contiene un archivo de configuración disponible en `WebChatTest/src/main/resources/config.json` con el siguiente aspecto:
+
+```json
+{
+    "apps" : [
+        // Ejemplo de aplicación local
+        {
+            "name" : "NodeJS",
+            "commands" : "node app.js",
+            "port" : 8080,
+        },
+        // Ejemplo de aplicación remota
+        {
+            "name" : "Vert.x",
+            "address" : "192.168.1.45",
+            "port" : 5000,
+        }
+    ],
+    "chats": [
+        {
+            "numChats": 1,
+            "users": [10, 20, 30, 40, 50, 60]
+        }
+    ]
+}
+```
+
+Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se define en la siguiente tabla:
+
+| Propiedad  | Valor      | Obligatorio | Por defecto    | Explicación |
+| ---------- | ---------- | ----------  | ----------     | ----------  |
+| name       | String     |     Si      |      -         | Nombre de la aplicación |
+| commands   | String     |     No      |      -         | Comando(s) que lanzan la aplicación  |                         
+| port       | Number     |     No      |    9000        | Puerto en el que escucha la aplicación           |
+| folderName | String     |     No      | name+"-WebChat"| Nombre de la carpeta donde se encuentra la aplicación|
+| address    | String     |     No      |  127.0.0.0     | Dirección IP del host de la aplicación |
+| delay      | Number     |     No      |   10000        | Tiempo (en ms) que se espera a que arranque la aplicación|
+
+### Aplicaciones locales
+
+El proyecto de la aplicación debe encontrarse en el mismo directorio que la aplicación que realiza las pruebas, WebChatTest.
+
+Para aplicaciones locales, **es obligatorio** especificar los comandos de arranque de la aplicación. Además, no debe sobrescribirse la dirección.
+
+### Aplicaciones remotas
+
+Las aplicaciones que se ejecuten de forma remota (no en las misma máquina que ejecuta las pruebas) **deben especificar su dirección** con la dirección pertinente (al igual que el puerto).
+
+No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
