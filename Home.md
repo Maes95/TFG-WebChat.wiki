@@ -91,18 +91,27 @@ Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se 
 | folderName | String     |     No      | name+"-WebChat"| Nombre de la carpeta donde se encuentra la aplicación|
 | address    | String     |     No      |  127.0.0.0     | Dirección IP del host de la aplicación |
 | delay      | Number     |     No      |   10000        | Tiempo (en ms) que se espera a que arranque la aplicación|
+| remote     | Boolean    |     No      |  false         | Indica si la máquina corre en remoto |
 
 ### Aplicaciones locales
 
-El proyecto de la aplicación debe encontrarse en el mismo directorio que la aplicación que realiza las pruebas, WebChatTest.
+Son las aplicaciones que lanzadas por `WebChatTest`
 
-Para aplicaciones locales, **es obligatorio** especificar los comandos de arranque de la aplicación. Además, no debe sobrescribirse la dirección.
+* El proyecto de la aplicación debe encontrarse en el mismo directorio que la aplicación que realiza las pruebas, WebChatTest.
+
+* **Es obligatorio** especificar los comandos de arranque de la aplicación. 
+
+* No debe sobrescribirse la dirección.
 
 ### Aplicaciones remotas
 
-Las aplicaciones que se ejecuten de forma remota (no en las misma máquina que ejecuta las pruebas) **deben especificar su dirección** con la dirección pertinente (al igual que el puerto).
+Son las aplicaciones que NO lanzadas por `WebChatTest`
 
-No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
+* **Es obligatorio** que especifique el parametro 'remote' a true.
+
+* **Es obligatorio** que especifique la dirección dónde se ejecuta, a no ser que corra en la misma máquina.
+
+* No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
 
 ## ¿Cómo pruebo mi aplicación?
 
