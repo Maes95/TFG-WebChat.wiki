@@ -95,7 +95,7 @@ Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se 
 
 ### Aplicaciones locales
 
-Son las aplicaciones que lanzadas por `WebChatTest`
+Son las aplicaciones lanzadas por `WebChatTest`
 
 * El proyecto de la aplicación debe encontrarse en el mismo directorio que la aplicación que realiza las pruebas, WebChatTest.
 
@@ -105,9 +105,9 @@ Son las aplicaciones que lanzadas por `WebChatTest`
 
 ### Aplicaciones remotas
 
-Son las aplicaciones que NO lanzadas por `WebChatTest`
+Son las aplicaciones NO lanzadas por `WebChatTest`
 
-* **Es obligatorio** que especifique el parametro 'remote' a true.
+* **Es obligatorio** que especifique el parámetro `remote` a true.
 
 * **Es obligatorio** que especifique la dirección dónde se ejecuta, a no ser que corra en la misma máquina.
 
