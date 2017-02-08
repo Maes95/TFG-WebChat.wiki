@@ -108,3 +108,7 @@ No es necesario, por tanto, especificar los comandos de arranque ni la carpeta d
 
 Una vez hayas construido tu aplicación y hayas incluido correctamente tu aplicación en la configuración, solo tendras que lanzar la aplicación de pruebas:
 
+```sh
+$ cd WebChatTest
+$ mvn test
+```
