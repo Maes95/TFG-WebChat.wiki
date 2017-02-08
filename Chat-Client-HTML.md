@@ -1,4 +1,4 @@
-Ejemplo de cliente HTML, por defecto escuchat del puerto 9000
+Ejemplo de cliente HTML, por defecto escucha del puerto 9000
 ```html
 <!DOCTYPE html>
 <html>
