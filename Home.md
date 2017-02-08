@@ -106,7 +106,7 @@ No es necesario, por tanto, especificar los comandos de arranque ni la carpeta d
 
 ## ¿Cómo pruebo mi aplicación?
 
-Una vez hayas construido tu aplicación y hayas incluido correctamente tu aplicación en la configuración, solo tendras que lanzar la aplicación de pruebas:
+Una vez hayas construido tu aplicación y la hayas incluido correctamente en la configuración, solo tendrás que lanzar la aplicación de pruebas:
 
 ```sh
 $ cd WebChatTest
