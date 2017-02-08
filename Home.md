@@ -103,3 +103,8 @@ Para aplicaciones locales, **es obligatorio** especificar los comandos de arranq
 Las aplicaciones que se ejecuten de forma remota (no en las misma máquina que ejecuta las pruebas) **deben especificar su dirección** con la dirección pertinente (al igual que el puerto).
 
 No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
+
+## ¿Cómo pruebo mi aplicación?
+
+Una vez hayas construido tu aplicación y hayas incluido correctamente tu aplicación en la configuración, solo tendras que lanzar la aplicación de pruebas:
+
