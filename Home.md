@@ -92,6 +92,8 @@ Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se 
 | address    | String     |     No      |  127.0.0.0     | Dirección IP del host de la aplicación |
 | delay      | Number     |     No      |   10000        | Tiempo (en ms) que se espera a que arranque la aplicación|
 | remote     | Boolean    |     No      |  false         | Indica si la máquina corre en remoto |
+| pid        | Number     |     No      |      -         | PID del proceso |
+
 
 ### Aplicaciones locales
 
@@ -112,6 +114,8 @@ Son las aplicaciones NO lanzadas por `WebChatTest`
 * **Es obligatorio** que especifique la dirección dónde se ejecuta, a no ser que corra en la misma máquina.
 
 * No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
+
+* Si la aplicación corre en la misma máquina y se quieren obtener las medidas de rendimiento, es necesario incluir en la configuración su `pid`
 
 ## ¿Cómo pruebo mi aplicación?
 
