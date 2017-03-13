@@ -1,14 +1,14 @@
-# Construcción de una aplicación
+# How to build an aplication
 
-## ¿Qué requisitos tiene que cumplir una aplicación para poder probarse?
+## What are the requirements for an application to be tested?
 
-La aplicación en cuestión debe poder soportar un chat en el que varios usuarios puedan comunicarse entre si. 
+The application in question must be able to support a chat in which several users can communicate with each other.
 
-Requiere lanzar la aplicación como un servidor que escuche de un puerto concreto y ofrecer una conexión WebSocket sobre la dirección '/chat'.
+Requires launching the application as a server listening from a specific port and offering a WebSocket connection on the '/ chat' address.
 
-### Primera conexión
+### First conexion
 
-El cliente, al establecer la conexión enviará sus datos en un string, que podrá formatearse a JSON y tiene la siguiente estructura:
+When the client establishing the connection, will send his data in a string, that can be formatted to JSON and has the following structure:
 
 ```json
 {
@@ -17,11 +17,11 @@ El cliente, al establecer la conexión enviará sus datos en un string, que podr
 }
 ```
 
-La aplicación debe almacenar estos datos junto a la conexión websocket, de forma que queden "registrados".
+The application must store this data with the websocket connection, so that they are "registered".
 
-### Gestión de mensajes
+### Message Management
 
-Una vez se ha establecido la conexión y se ha mandado el mensaje de inicialización, el cliente enviará mensajes a la aplicación, de nuevo como un String, que se podrá formatear a un JSON con la siguiente estructura:
+Once the connection has been established and the initialization message has been sent, the client will send messages to the application, again as a String, which can be formatted to a JSON with the following structure:
 
 ```json
 {
@@ -31,17 +31,18 @@ Una vez se ha establecido la conexión y se ha mandado el mensaje de inicializac
 }
 ```
 
-Este mensaje debe ser reenviado por la aplicación a todos los usuarios cuya sala de chat sea la misma que la del mensaje.
+This message must be forwarded by the application to all users whose chat room is the same as the message.
 
-**IMPORTANTE**: No debe confundirse un mensaje de chat con un mensaje de conexión, la forma de diferenciarlos es por la existencia o no de la clave `"message"` en el JSON.
+** IMPORTANT **: Do not confuse a chat message with a connection message, the way to differentiate them is by the existence or not of the `"message"` key in the JSON.
 
-### Desconexión
 
-La aplicación debe gestionar la desconexión de usuarios, de forma que cuando un usuario se desconecta, este debe eliminarse de la aplicación para que no se le reenvíen mensajes.
+### Disconnection
 
-### Opcionales
+The application must manage the disconnection of users. When a user disconnects, it must be removed from the application so that messages are not forwarded to it.
 
-Aunque las pruebas que se realizan no lo requieren, la aplicación puede impedir que dos usuarios con el mismo nombre puedan conectarse (independientemente del chat al que pertenezcan). En caso de que ya exista el usuario debería enviar un mensaje de vuelta al cliente tal y cómo se muestra a continuación:
+### Optional
+
+Although the tests are not required it, the application can prevent two users with the same name can connect (regardless of the chat to which they belong). In case it already exists the user should send a message back to the client as shown below:
 
 ```json
 {
@@ -50,7 +51,7 @@ Aunque las pruebas que se realizan no lo requieren, la aplicación puede impedir
 }
 ```
 
-Además, y de cara a probar rápidamente el correcto funcionamiento de la aplicación, puede ofrecerse un cliente http que permita realizar la conexión desde el navegador. La plantilla de este cliente puede encontrarse [aquí](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
+In addition, and in order to quickly test the correct operation of the application, you can offer an http client that allows the connection from the browser. The template of this client can be found [here](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
 
 ## ¿Cómo incluyo una aplicación en una comparativa?
 
@@ -95,31 +96,31 @@ Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se 
 | pid        | Number     |     No      |      -         | PID del proceso |
 
 
-### Aplicaciones locales
+### Local aplications
 
-Son las aplicaciones lanzadas por `WebChatTest`
+These are the applications launched by `WebChatTest`
 
-* El proyecto de la aplicación debe encontrarse en el mismo directorio que la aplicación que realiza las pruebas, WebChatTest.
+* The application project must be in the same directory as the testing application, WebChatTest.
 
-* **Es obligatorio** especificar los comandos de arranque de la aplicación. 
+* ** It should ** specify the startup commands for the application.
 
-* No debe sobrescribirse la dirección.
+* The address should not be overwritten.
 
-### Aplicaciones remotas
+### Remote aplications
 
-Son las aplicaciones NO lanzadas por `WebChatTest`
+These are the applications NOT launched by `WebChatTest`
 
-* **Es obligatorio** que especifique el parámetro `remote` a true.
+* ** It should ** specify the `remote` parameter to true.
 
-* **Es obligatorio** que especifique la dirección dónde se ejecuta, a no ser que corra en la misma máquina.
+* ** It should ** specify the address where it is run, unless it runs on the same machine.
 
-* No es necesario, por tanto, especificar los comandos de arranque ni la carpeta de la aplicación. El retraso es fijo para las aplicaciones remotas (0 ms).
+* It is not necessary, therefore, to specify the boot commands or the application folder. The delay is fixed for remote applications (0 ms).
 
-* Si la aplicación corre en la misma máquina y se quieren obtener las medidas de rendimiento, es necesario incluir en la configuración su `pid`
+* If the application runs on the same machine and you want to get the performance measures, it is necessary to include in the configuration your `pid`
 
-## ¿Cómo pruebo mi aplicación?
+## How do I test my application?
 
-Una vez hayas construido tu aplicación y la hayas incluido correctamente en la configuración, solo tendrás que lanzar la aplicación de pruebas:
+Once you have built your application and you have included it correctly in the configuration, you only have to launch the test application:
 
 ```sh
 $ cd WebChatTest
