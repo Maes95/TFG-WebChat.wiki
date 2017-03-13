@@ -4,7 +4,7 @@
 
 The application in question must be able to support a chat in which several users can communicate with each other.
 
-Requires launching the application as a server listening from a specific port and offering a WebSocket connection on the '/ chat' address.
+Requires launching the application as a server listening from a specific port and offering a WebSocket connection on the `/chat` address.
 
 ### First conexion
 
@@ -33,7 +33,7 @@ Once the connection has been established and the initialization message has been
 
 This message must be forwarded by the application to all users whose chat room is the same as the message.
 
-** IMPORTANT **: Do not confuse a chat message with a connection message, the way to differentiate them is by the existence or not of the `"message"` key in the JSON.
+**IMPORTANT**: Do not confuse a chat message with a connection message, the way to differentiate them is by the existence or not of the `"message"` key in the JSON.
 
 
 ### Disconnection
@@ -53,9 +53,9 @@ Although the tests are not required it, the application can prevent two users wi
 
 In addition, and in order to quickly test the correct operation of the application, you can offer an http client that allows the connection from the browser. The template of this client can be found [here](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
 
-## ¿Cómo incluyo una aplicación en una comparativa?
+## How do I include an application in a comparison?
 
-**WebChatTest** contiene un archivo de configuración disponible en `WebChatTest/src/main/resources/config.json` con el siguiente aspecto:
+**WebChatTest** contains a configuration file available in `WebChatTest/src/main/resources/config.json` looking like this:
 
 ```json
 {
@@ -82,18 +82,18 @@ In addition, and in order to quickly test the correct operation of the applicati
 }
 ```
 
-Nuestra aplicación se incluirá como un nuevo objeto a "apps", cuyo formato se define en la siguiente tabla:
+Our application will be included as a new object to "apps", whose format is defined in the following table:
 
-| Propiedad  | Valor      | Obligatorio | Por defecto    | Explicación |
+| Property   | Value      | Required    | Default        | Explanation |
 | ---------- | ---------- | ----------  | ----------     | ----------  |
-| name       | String     |     Si      |      -         | Nombre de la aplicación |
-| commands   | String     |     No      |      -         | Comando(s) que lanzan la aplicación  |                         
-| port       | Number     |     No      |    9000        | Puerto en el que escucha la aplicación           |
-| folderName | String     |     No      | name+"-WebChat"| Nombre de la carpeta donde se encuentra la aplicación|
-| address    | String     |     No      |  127.0.0.0     | Dirección IP del host de la aplicación |
-| delay      | Number     |     No      |   10000        | Tiempo (en ms) que se espera a que arranque la aplicación|
-| remote     | Boolean    |     No      |  false         | Indica si la máquina corre en remoto |
-| pid        | Number     |     No      |      -         | PID del proceso |
+| name       | String     |     Si      |      -         | Name of aplication |
+| commands   | String     |     No      |      -         | Command/s which launh the app  |                         
+| port       | Number     |     No      |    9000        | Port on which the application listens   |
+| folderName | String     |     No      | name+"-WebChat"| Name of the folder where the application is located |
+| address    | String     |     No      |  127.0.0.0     | IP address of the application host |
+| delay      | Number     |     No      |   10000        | Time (in ms) that is expected to start the application|
+| remote     | Boolean    |     No      |  false         | If the machine runs on remote |
+| pid        | Number     |     No      |      -         | PID of process |
 
 
 ### Local aplications
@@ -102,7 +102,7 @@ These are the applications launched by `WebChatTest`
 
 * The application project must be in the same directory as the testing application, WebChatTest.
 
-* ** It should ** specify the startup commands for the application.
+* It **should** specify the startup commands for the application.
 
 * The address should not be overwritten.
 
@@ -110,9 +110,9 @@ These are the applications launched by `WebChatTest`
 
 These are the applications NOT launched by `WebChatTest`
 
-* ** It should ** specify the `remote` parameter to true.
+* It **should** specify the `remote` parameter to true.
 
-* ** It should ** specify the address where it is run, unless it runs on the same machine.
+* It **should** specify the address where it is run, unless it runs on the same machine.
 
 * It is not necessary, therefore, to specify the boot commands or the application folder. The delay is fixed for remote applications (0 ms).
 
