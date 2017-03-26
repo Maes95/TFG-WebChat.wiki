@@ -87,6 +87,8 @@ Our application will be included as a new object to "apps", whose format is defi
 | Property   | Value      | Required    | Default        | Explanation |
 | ---------- | ---------- | ----------  | ----------     | ----------  |
 | name       | String     |     Si      |      -         | Name of aplication |
+| globalDefinition | String     |     No      |      No definition         | Definition of tecnology |
+| specificDefinition | String     |     No      |      -         | Specific definition of tecnology |
 | commands   | String     |     No      |      -         | Command/s which launh the app  |                         
 | port       | Number     |     No      |    9000        | Port on which the application listens   |
 | folderName | String     |     No      | name+"-WebChat"| Name of the folder where the application is located |
