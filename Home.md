@@ -1,10 +1,10 @@
-# How to build an aplication
+# How to build an application
 
 ## What are the requirements for an application to be tested?
 
 The application in question must be able to support a chat in which several users can communicate with each other.
 
-Requires launching the application as a server listening from a specific port and offering a WebSocket connection on the `/chat` address.
+Requires launching the application as a server listening at port and offering a WebSocket connection on the `/chat` address.
 
 ### First conexion
 
@@ -17,7 +17,7 @@ When the client establishing the connection, will send his data in a string, tha
 }
 ```
 
-The application must store this data with the websocket connection, so that they are "registered".
+The application must store this data with the websocket connection so that they are "registered".
 
 ### Message Management
 
@@ -51,7 +51,7 @@ Although the tests are not required it, the application can prevent two users wi
 }
 ```
 
-In addition, and in order to quickly test the correct operation of the application, you can offer an http client that allows the connection from the browser. The template of this client can be found [here](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
+In addition, and in order to quickly test the correct operation of the application, you can offer an Http client that allows the connection from the browser. The template of this client can be found [here](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
 
 ## How do I include an application in a comparison?
 
@@ -86,10 +86,10 @@ Our application will be included as a new object to "apps", whose format is defi
 
 | Property   | Value      | Required    | Default        | Explanation |
 | ---------- | ---------- | ----------  | ----------     | ----------  |
-| name       | String     |     Si      |      -         | Name of aplication |
-| globalDefinition | String     |     No      |  No definition provided    | Definition of tecnology |
-| specificDefinition | String     |     No      |      -         | Specific definition of tecnology |
-| commands   | String     |     No      |      -         | Command/s which launh the app  |                         
+| name       | String     |     Si      |      -         | Name of application |
+| globalDefinition | String     |     No      |  No definition provided    | Definition of technology |
+| specificDefinition | String     |     No      |      -         | Specific definition of technology |
+| commands   | String     |     No      |      -         | Command/s which launch the app  |                         
 | port       | Number     |     No      |    9000        | Port on which the application listens   |
 | folderName | String     |     No      | name+"-WebChat"| Name of the folder where the application is located |
 | address    | String     |     No      |  127.0.0.0     | IP address of the application host |
