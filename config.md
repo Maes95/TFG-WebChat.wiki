@@ -2,7 +2,7 @@
 {
     "apps" : [
        {
-            "name" : "AkkaPlay-WebChat",
+            "name" : "AkkaPlay",
             "globalDefinition": "Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM",
             "commands" : "./target/universal/play-java-1.0-SNAPSHOT/bin/play-java "
         }
@@ -17,6 +17,18 @@
             "globalDefinition": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.",
             "specificDefinition": "A single instance of Node.js runs in a single thread. To take advantage of multi-core systems, this application use Node’s cluster library.",
             "commands" : "node master.js"
+        },
+        {
+            "name" : "Vertx",
+            "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
+            "pecificDefinition": "This application has been built with Vert.x eventbus",
+            "commands" : "mvn exec:java"
+        },
+        {
+            "name" : "VertxNoEventBus",
+            "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
+            "pecificDefinition": "This application has been built without use the vertx event bus",
+            "commands" : "mvn exec:java"
         }
 
     ],
