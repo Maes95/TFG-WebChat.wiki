@@ -21,13 +21,14 @@
         {
             "name" : "Vertx",
             "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
-            "pecificDefinition": "This application has been built with Vert.x eventbus",
+            "specificDefinition": "This application has been built with Vert.x eventbus",
+            "port": 5000,
             "commands" : "mvn exec:java"
         },
         {
             "name" : "VertxNoEventBus",
             "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
-            "pecificDefinition": "This application has been built without use the vertx event bus",
+            "specificDefinition": "This application has been built without use the vertx event bus",
             "commands" : "mvn exec:java"
         }
 
