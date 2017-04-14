@@ -26,7 +26,7 @@
             "commands" : "mvn exec:java"
         },
         {
-            "name" : "VertxNoEventBus",
+            "name" : "VertxNoEventbus",
             "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
             "specificDefinition": "This application has been built without use the vertx event bus",
             "commands" : "mvn exec:java"
