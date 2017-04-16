@@ -5,7 +5,7 @@
             "name" : "AkkaPlay",
             "globalDefinition": "Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM",
             "commands" : "./target/universal/play-java-1.0-SNAPSHOT/bin/play-java "
-        }
+        },
         {
             "name" : "NodeJS",
             "globalDefinition": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.",
@@ -17,6 +17,18 @@
             "globalDefinition": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.",
             "specificDefinition": "A single instance of Node.js runs in a single thread. To take advantage of multi-core systems, this application use Node’s cluster library.",
             "commands" : "node master.js"
+        },
+        {
+            "name" : "SpringBoot-Tomcat",
+            "globalDefinition": "Spring is a framework for application development and investment control container, open source for the Java platform. Spring Boot makes it easy to create Spring-powered, production-grade applications and services with minimum effort.",
+            "specificDefinition": "This application use Tomcat as server.",
+            "commands" : "mvn spring-boot:run"
+        },
+        {
+            "name" : "SpringBoot-Jetty",
+            "globalDefinition": "Spring is a framework for application development and investment control container, open source for the Java platform. Spring Boot makes it easy to create Spring-powered, production-grade applications and services with minimum effort.",
+            "specificDefinition": "This application use Jetty as server.",
+            "commands" : "mvn spring-boot:run"
         },
         {
             "name" : "Vertx",
