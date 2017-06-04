@@ -8,4 +8,5 @@ A HTML client example for WebChat applications
 - [client.html](https://github.com/Maes95/TFG-WebChat/wiki/Chat-Client-HTML)
 
 A guide to build your own  report
+- [How to generate a report](https://github.com/Maes95/TFG-WebChat/wiki/How-to-generate-a-report)
 
