@@ -60,13 +60,11 @@ In addition, and in order to quickly test the correct operation of the applicati
 ```json
 {
     "apps" : [
-        // Ejemplo de aplicación local
         {
             "name" : "NodeJS",
             "commands" : "node app.js",
             "port" : 8080,
         },
-        // Ejemplo de aplicación remota
         {
             "name" : "Vert.x",
             "address" : "192.168.1.45",
