@@ -82,11 +82,11 @@ In addition, and in order to quickly test the correct operation of the applicati
 
 Our application will be included as a new object to "apps", whose format is defined in the following table:
 
-| Property   | Value      | Required    | Default        | Explanation |
+| Property   | Type      | Required    | Default        | Explanation |
 | ---------- | ---------- | ----------  | ----------     | ----------  |
 | name       | String     |     Si      |      -         | Name of application |
 | globalDefinition | String     |     No      |  No definition provided    | Definition of technology |
-| specificDefinition | String     |     No      |      -         | Specific definition of technology |
+| specificDefinition | String     |     No      |      -         | Specific definition of application |
 | commands   | String     |     No      |      -         | Command/s which launch the app  |                         
 | port       | Number     |     No      |    9000        | Port on which the application listens   |
 | folderName | String     |     No      | name+"-WebChat"| Name of the folder where the application is located |
