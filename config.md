@@ -4,7 +4,7 @@
        {
             "name" : "AkkaPlay",
             "globalDefinition": "Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM",
-            "commands" : "./target/universal/play-java-1.0-SNAPSHOT/bin/play-java "
+            "commands" : "./target/universal/webchat-1.0/bin/webchat"
         },
         {
             "name" : "NodeJS",
@@ -34,7 +34,6 @@
             "name" : "Vertx",
             "globalDefinition": "Vert.x is event driven and non blocking framework which can handle a lot of concurrency using a small number of kernel threads. ",
             "specificDefinition": "This application has been built with Vert.x eventbus",
-            "port": 5000,
             "commands" : "mvn exec:java"
         },
         {
